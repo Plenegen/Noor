@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10B981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#059669;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="45" fill="url(#grad1)"/>
+  <path d="M50 15 C30 15 15 30 15 50 C15 70 30 85 50 85 C70 85 85 70 85 50 C85 30 70 15 50 15 Z M50 75 C35 75 25 65 25 50 C25 35 35 25 50 25 C65 25 75 35 75 50 C75 65 65 75 50 75 Z" fill="#fff" opacity="0.3"/>
+  <path d="M50 25 C40 25 32 35 32 48 C32 58 38 66 46 68 L46 72 L42 72 L42 75 L58 75 L58 72 L54 72 L54 68 C62 66 68 58 68 48 C68 35 60 25 50 25 Z M50 30 C56 30 61 37 61 46 C61 54 57 60 52 62 L52 55 L57 50 L55 48 L50 53 L45 48 L43 50 L48 55 L48 62 C43 60 39 54 39 46 C39 37 44 30 50 30 Z" fill="#fff"/>
+</svg>
