@@ -12,6 +12,7 @@ import {
   Star
 } from 'lucide-react';
 import { toast, Toaster } from 'sonner';
+import { Analytics } from '@vercel/analytics/react';
 
 // Import all components
 import HomeDashboard from './sections/HomeDashboard';
@@ -1273,6 +1274,9 @@ function App() {
           setShowOnboarding(false);
         }}
       />
+
+      {/* Vercel Analytics */}
+      <Analytics />
     </div>
   );
 }
